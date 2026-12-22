@@ -7,9 +7,10 @@ import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
 
 public class MainActivity extends AppCompatActivity {
-
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -20,5 +21,14 @@ public class MainActivity extends AppCompatActivity {
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
         });
+
+        var recyclerView = (RecyclerView) findViewById(R.id.recycler_view);
+        var entries = new GuideEntry[] {
+                new GuideEntry(R.mipmap.entry_01, "クロワッサン", "サクサクしていて美味しい"),
+                new GuideEntry(R.mipmap.entry_02, "メロンパン", "甘くて美味しい"),
+                new GuideEntry(R.mipmap.entry_03, "食パン", "ふわふわしていて美味しい")
+        };
+        recyclerView.setLayoutManager(new LinearLayoutManager(this));
+        recyclerView.setAdapter(new GuideAdapter(entries));
     }
 }
