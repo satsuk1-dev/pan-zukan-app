@@ -16,7 +16,7 @@
         android:layout_margin="8dp"
         android:contentDescription="@null"
         android:scaleType="fitCenter"
-        tools:src="@drawable/entry_01" />
+        tools:src="@mipmap/entry_01" />
 
     <TextView
         android:id="@+id/txt_name"
@@ -24,6 +24,6 @@
         android:layout_height="wrap_content"
         android:layout_marginEnd="12dp"
         android:textAppearance="?attr/textAppearanceTitleLarge"
-        tools:text="あんぱん" />
+        tools:text="クロワッサン" />
 
 </LinearLayout>
