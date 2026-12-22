@@ -26,7 +26,9 @@ public class MainActivity extends AppCompatActivity {
         var entries = new GuideEntry[] {
                 new GuideEntry(R.mipmap.entry_01, "クロワッサン", "サクサクしていて美味しい"),
                 new GuideEntry(R.mipmap.entry_02, "メロンパン", "甘くて美味しい"),
-                new GuideEntry(R.mipmap.entry_03, "食パン", "ふわふわしていて美味しい")
+                new GuideEntry(R.mipmap.entry_03, "食パン", "ふわふわしていて美味しい"),
+                new GuideEntry(R.mipmap.entry_04,"ベーグル","シンプルで美味しい"),
+                new GuideEntry(R.mipmap.entry_05,"シナモンロール","シナモンと上の砂糖が美味しい")
         };
         recyclerView.setLayoutManager(new LinearLayoutManager(this));
         recyclerView.setAdapter(new GuideAdapter(entries));
